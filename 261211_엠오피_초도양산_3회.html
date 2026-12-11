@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lot 비교: FK111 · FK251 · FK261 | just Ceramic Resin</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+  :root{--ink:#1f2937;--mute:#6b7280;--line:#d1d5db;--bg:#f7f7fa;--head:#1f2937;
+        --pass-bg:#dcf2dc;--pass:#1a7333;--fail-bg:#fadbdb;--fail:#b31a1a;--hold-bg:#ffedcc;--hold:#b36600;
+        --na-bg:#f0f0f0;--na:#808080;--flag:#c01919}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:Pretendard,-apple-system,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:14px;line-height:1.5}
+  .wrap{max-width:1180px;margin:0 auto;padding:32px 20px 48px}
+  h1{font-size:24px;margin:0 0 4px}
+  .sub{color:var(--mute);font-size:13px;margin-bottom:24px}
+  h2{font-size:17px;margin:36px 0 10px}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .card{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:16px 18px}
+  .card .lot{font-size:20px;font-weight:700}
+  .card .verdict{display:inline-block;margin-top:8px;padding:4px 10px;border-radius:999px;font-weight:700;font-size:13px}
+  .card .why{color:var(--mute);font-size:12.5px;margin-top:8px}
+  .tbl-wrap{overflow-x:auto;background:#fff;border:1px solid #e5e7eb;border-radius:10px}
+  table{border-collapse:collapse;width:100%;min-width:760px}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:center;white-space:nowrap}
+  th{background:var(--head);color:#fff;font-weight:600;font-size:13px}
+  td.l{text-align:left}
+  tr.total td{background:#f3f4f6;font-weight:700}
+  .b{display:inline-block;min-width:54px;padding:2px 8px;border-radius:6px;font-weight:700;font-size:12.5px}
+  .PASS{background:var(--pass-bg);color:var(--pass)}
+  .FAIL{background:var(--fail-bg);color:var(--fail)}
+  .HOLD{background:var(--hold-bg);color:var(--hold)}
+  .NA{background:var(--na-bg);color:var(--na)}
+  td.flag{color:var(--flag);font-weight:700;outline:2px dotted var(--flag);outline-offset:-3px}
+  .legend{display:flex;flex-wrap:wrap;gap:16px;align-items:center;font-size:12.5px;color:var(--mute);margin:8px 0 0}
+  .legend .sw{display:inline-block;padding:1px 8px;border-radius:4px;margin-right:4px}
+  .legend .flagsw{color:var(--flag);font-weight:700;outline:2px dotted var(--flag);outline-offset:1px;padding:0 6px}
+  .notes{margin-top:28px;font-size:12.5px;color:var(--mute)}
+  .notes li{margin:4px 0}
+  footer{margin-top:32px;font-size:12px;color:#9ca3af}
+  @media (max-width:720px){.cards{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Lot 비교: FK111 · FK251 · FK261</h1>
+  <div class="sub">just Ceramic Resin (세라믹 하이브리드 레진) 완제품 QC 결과 · 데이터 기준일 2026-12-09 · 판정 기준: 사내 QC 기준표(판정기준_재시험)</div>
+
+  <div class="cards">
+    <div class="card"><div class="lot">FK111</div><span class="verdict PASS">PASS</span>
+      <div class="why">측정 9개 항목 모두 기준 충족. 굴곡강도 평균 130.12 MPa로 기준 대비 여유 0.12 MPa.</div></div>
+    <div class="card"><div class="lot">FK251</div><span class="verdict PASS">PASS</span>
+      <div class="why">9개 항목 모두 기준 충족. 굴곡강도 140.41 MPa로 세 Lot 중 최고, 시편 간 편차(CV 2.4 %)도 가장 작음.</div></div>
+    <div class="card"><div class="lot">FK261</div><span class="verdict FAIL">FAIL</span>
+      <div class="why">굴곡강도 127.37 MPa, 탄성계수 3.93 GPa 미달. 두 항목 모두 시편 2개가 하한 미달이라 재시험 없이 FAIL.</div></div>
+  </div>
+
+  <h2>① 항목별 결과 및 판정</h2>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>No</th><th>항목</th><th>단위</th><th>규격</th><th>FK111</th><th>FK251</th><th>FK261</th><th>FK111 판정</th><th>FK251 판정</th><th>FK261 판정</th><th>Lot 간 CV (%)</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td class="l">Appearance</td><td>-</td><td>Liquid</td><td>Liquid</td><td>Liquid</td><td>Liquid</td><td><span class="b PASS">PASS</span></td><td><span class="b PASS">PASS</span></td><td><span class="b PASS">PASS</span></td><td>-</td></tr>
+      <tr><td>2</td><td class="l">Specific gravity</td><td>-</td><td>1.2 - 1.3</td><td>1.27</td><td>1.26</td><td>1.26</td><td><span class="b PASS">PASS</span></td><td><span class="b PASS">PASS</span></td><td><span class="b PASS">PASS</span></td><td>0.5</td></tr>
+      <tr><td>3</td><td class="l">Viscosity</td><td>cP</td><td>≤ 700</td><td class="flag">341.36</td><td class="flag">177.68</td><td class="flag">263.44</td><td><span class="b PASS">PASS</span></td><td><span class="b PASS">PASS</span></td><td><span class="b PASS">PASS</span></td><td class="flag">31.4</td></tr>
+      <tr><td>4</td><td class="l">Grind gauge value</td><td>μm</td><td>≤ 15</td><td>14.60</td><td>14.20</td><td>13.40</td><td><span class="b PASS">PASS</span></td><td><span class="b PASS">PASS</span></td><td><span class="b PASS">PASS</span></td><td>4.3</td></tr>
+      <tr><td>5</td><td class="l">굴곡강도 (수침전)</td><td>MPa</td><td>≥ 130</td><td class="flag">130.12</td><td class="flag">140.41</td><td>127.37</td><td><span class="b PASS">PASS</span></td><td><span class="b PASS">PASS</span></td><td><span class="b FAIL">FAIL</span></td><td class="flag">5.2</td></tr>
+      <tr><td>5-6</td><td class="l">탄성계수 (수침전)</td><td>GPa</td><td>≥ 4.0</td><td class="flag">4.47</td><td class="flag">4.40</td><td>3.93</td><td><span class="b PASS">PASS</span></td><td><span class="b PASS">PASS</span></td><td><span class="b FAIL">FAIL</span></td><td class="flag">6.8</td></tr>
+      <tr><td>6</td><td class="l">경도 (Shore D)</td><td>Shore D</td><td>≥ 85</td><td>89.0</td><td>87.5</td><td>88.0</td><td><span class="b PASS">PASS</span></td><td><span class="b PASS">PASS</span></td><td><span class="b PASS">PASS</span></td><td>0.9</td></tr>
+      <tr><td>7</td><td class="l">투과율 (Transmittance)</td><td>%</td><td>≥ 40 (2 mm)</td><td>43.0</td><td>45.5</td><td>45.1</td><td><span class="b PASS">PASS</span></td><td><span class="b PASS">PASS</span></td><td><span class="b PASS">PASS</span></td><td>3.0</td></tr>
+      <tr><td>13</td><td class="l">시적 테스트 (Fit test)</td><td>-</td><td>Pass</td><td>PASS</td><td>PASS</td><td>PASS</td><td><span class="b PASS">PASS</span></td><td><span class="b PASS">PASS</span></td><td><span class="b PASS">PASS</span></td><td>-</td></tr>
+      <tr class="total"><td colspan="7">종합 판정</td><td><span class="b PASS">PASS</span></td><td><span class="b PASS">PASS</span></td><td><span class="b FAIL">FAIL</span></td><td></td></tr>
+    </tbody>
+  </table></div>
+  <div class="legend">
+    <span><span class="flagsw">123.4</span> 기준은 통과했지만 Lot 간 또는 시편 간 CV ≥ 5 %</span>
+  </div>
+
+  <h2>② 굴곡강도 · 탄성계수 시편별 비교</h2>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>Lot</th><th>항목</th><th>단위</th><th>시편1</th><th>시편2</th><th>시편3</th><th>평균</th><th>표준편차</th><th>CV (%)</th><th>하한 미달 시편 수</th><th>재시험 규정 적용</th></tr></thead>
+    <tbody>
+      <tr><td>FK111</td><td>굴곡강도</td><td>MPa</td><td>124.26</td><td>133.60</td><td>132.51</td><td>130.12</td><td>5.11</td><td>3.9</td><td>1</td><td><span class="b PASS">PASS</span></td></tr>
+      <tr><td>FK251</td><td>굴곡강도</td><td>MPa</td><td>143.62</td><td>136.81</td><td>140.79</td><td>140.41</td><td>3.42</td><td>2.4</td><td>0</td><td><span class="b PASS">PASS</span></td></tr>
+      <tr><td>FK261</td><td>굴곡강도</td><td>MPa</td><td>135.97</td><td>122.50</td><td>123.64</td><td>127.37</td><td>7.47</td><td>5.9</td><td>2</td><td><span class="b FAIL">FAIL</span></td></tr>
+      <tr><td>FK111</td><td>탄성계수</td><td>GPa</td><td class="flag">4.30</td><td class="flag">4.00</td><td class="flag">5.10</td><td class="flag">4.47</td><td class="flag">0.57</td><td class="flag">12.7</td><td>0</td><td><span class="b PASS">PASS</span></td></tr>
+      <tr><td>FK251</td><td>탄성계수</td><td>GPa</td><td class="flag">4.00</td><td class="flag">4.70</td><td class="flag">4.50</td><td class="flag">4.40</td><td class="flag">0.36</td><td class="flag">8.2</td><td>0</td><td><span class="b PASS">PASS</span></td></tr>
+      <tr><td>FK261</td><td>탄성계수</td><td>GPa</td><td>3.80</td><td>4.10</td><td>3.90</td><td>3.93</td><td>0.15</td><td>3.9</td><td>2</td><td><span class="b FAIL">FAIL</span></td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>③ 색상 L*a*b* (기록용, 판정 제외)</h2>
+  <div class="tbl-wrap"><table style="min-width:520px">
+    <thead><tr><th>Lot</th><th>L*</th><th>a*</th><th>b*</th><th>ΔE*ab (FK111 대비)</th></tr></thead>
+    <tbody>
+      <tr><td>FK111</td><td>-8.50</td><td>-7.84</td><td>0.66</td><td>-</td></tr>
+      <tr><td>FK251</td><td>-10.70</td><td>-11.30</td><td>-0.54</td><td>4.27</td></tr>
+      <tr><td>FK261</td><td>-8.81</td><td>-8.88</td><td>-0.06</td><td>1.30</td></tr>
+    </tbody>
+  </table></div>
+
+  <ul class="notes">
+    <li>Result는 각 Lot의 평균값(1회 측정 항목은 측정값)이며, 판정은 평균값을 사내 QC 기준과 비교한 결과임.</li>
+    <li>재시험 규정: 평균이 하한 미달이면서 시편 1개만 미달이면 재시험 대상, 2개 이상 미달이면 재시험 없이 FAIL.</li>
+    <li>편차 표시(붉은 점선): 기준은 통과했지만 Lot 간 CV(①) 또는 시편 간 CV(②)가 5 % 이상인 항목. 5 %는 사내 제안값임.</li>
+    <li>L* 값이 음수로 기록되어 있어 측색계의 상대값(ΔL*) 출력일 가능성이 있음. ΔE는 FK111 대비 참고값이며 마스터 기준 Lab은 아직 미확정.</li>
+  </ul>
+  <footer>© Gloud · just Ceramic Resin QC · 원본: OEM QC 기준표 (Google Sheets)</footer>
+</div>
+</body>
+</html>
